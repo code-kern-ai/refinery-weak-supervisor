@@ -4,7 +4,7 @@
 #
 #    pip-compile --output-file=requirements.txt requirements/requirements.in
 #
--e file:///home/runner/work/refinery-submodule-parent-images/refinery-submodule-parent-images/refinery-weak-supervisor/packages/weak-nlp
+-e ./packages/weak-nlp
     # via -r requirements/requirements.in
 annotated-doc==0.0.7
     # via
